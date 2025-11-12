@@ -1,8 +1,8 @@
 export const DATA = {
   home: {
     hero: {
-      name: "Sofiane Bahmed",
-      title: "Full stack developer & UI/UX Designer",
+      name: "Izzat Amir",
+      title: "Full stack developer (FinTech Specialist)",
       subtitle:
         "I build fast, accessible and visually engaging web experiences.",
     },
@@ -24,13 +24,13 @@ export const DATA = {
           color: "secondary",
         },
         {
-          name: "Mobile Development",
+          name: "Web Development",
           level: 85,
           icon: "lucide:smartphone",
           color: "success",
         },
         {
-          name: "Motion Design",
+          name: "API Development",
           level: 88,
           icon: "lucide:video",
           color: "warning",
@@ -102,60 +102,53 @@ export const DATA = {
   },
   about: {
     profile: {
-      name: "Sofiane Bahmed",
-      title: "Full Stack Developer",
+      name: "Izzat Amir",
+      title: "Full stack developer (FinTech Specialist)",
       image:
         "https://res.cloudinary.com/devq06psf/image/upload/v1750626923/chic_soba_bkhd8o.png",
       description: [
-        "I'm a creative full-stack developer with a passion for UI/UX design and clean code. I focus on building beautiful, functional, and high-performance websites and web apps.",
-        "My approach is both technical and aesthetic — I enjoy turning complex problems into elegant user experiences. I work primarily with modern frameworks like React, Vite, and TailwindCSS.",
-        "Outside of code, I enjoy motion design, product strategy, and always pushing the boundaries of front-end development.",
+        "I'm a creative full-stack developer with a passion for UI/UX design and clean code. I focus on building beautiful, functional and high-performance websites and web apps.",
+        "My capabilities to involve in fintech projects have allowed me to work on innovative solutions that enhance user experiences in the financial sector. I specialize in creating secure, user-friendly interfaces for banking, investment and payment applications.",
+        "Outside of code, I enjoy motion design, product strategy and always pushing the boundaries of technologies development.",
       ],
     },
     education: [
       {
-        title: "High School of Art and Design",
-        date: "2003 - 2006",
+        title: "Malaysia National University (UKM)",
+        date: "2021 - 2025",
         icon: "mdi:palette",
         description:
-          "Focused on foundational art and visual design principles, which sparked my early interest in creative problem solving. Explored traditional media, digital illustration, and visual storytelling.",
+          "Earned a Bachelor's degree with first class honors in Information System Development. Developed strong skills in software engineering, web development, database management and project management.",
       },
       {
-        title: "University of Technology and Design",
-        date: "2006 - 2010",
+        title: "Pusat PERMATA@Pintar Negara",
+        date: "2020 - 2021",
         icon: "mdi:school",
         description:
-          "Earned a Bachelor's degree in Computer Science with a minor in Design. Gained strong skills in software development, user interface engineering, data structures, and human-computer interaction.",
+          "Complete a Foundation in science stream with first class pointer.",
       },
       {
-        title: "Institute of Interactive Media",
-        date: "2011 - 2012",
+        title: "SM Sains Rembau",
+        date: "2015 - 2019",
         icon: "mdi:school-outline",
         description:
-          "Completed a Master's degree specializing in UX/UI Design and Front-End Development. Merged technical expertise with visual communication to design user-centered digital products and prototypes.",
+          "Completed my secondary school in course science stream and completed Sijil Pelajaran Malaysia with 8A 1B.",
       },
     ],
     experience: [
       {
-        title: "Creative Director",
-        date: "2018 - Present",
+        title: "Software Engineer (HCL Technologies)",
+        date: "2025 - Present",
         icon: "mdi:briefcase",
         description:
-          "Lead creative and development teams to build digital experiences that combine innovation with user empathy. Oversee branding, UI/UX strategy, and development pipelines for tech startups and clients.",
+          "Working as a Software Engineer at HCL Technologies, specializing in developing system solutions for clients in the financial sector. Responsibilities include designing, coding, testing, and maintaining software applications that meet client requirements and industry standards.",
       },
       {
-        title: "Senior UX Engineer",
-        date: "2015 - 2018",
+        title: "Full Stack Developer Intern (KPMG Malaysia)",
+        date: "2024 - 2025",
         icon: "mdi:monitor-dashboard",
         description:
-          "Designed and implemented high-fidelity web interfaces using React, Figma, and Tailwind. Collaborated cross-functionally with developers and designers to craft intuitive user flows and interactions.",
-      },
-      {
-        title: "Front-End Developer & Designer",
-        date: "2012 - 2015",
-        icon: "mdi:code-tags",
-        description:
-          "Developed responsive websites and applications with a focus on accessibility, visual aesthetics, and performance. Delivered pixel-perfect interfaces from wireframes to production code.",
+          "Contributed to the development of internal systems using .NET Core and React. Gained automation knowledge using Power Automate to streamline business processes among all KPMGs in Malaysia for Tax and Audit department use.",
       },
     ],
     technologies: {
@@ -169,6 +162,7 @@ export const DATA = {
           { name: "TypeScript", icon: "logos:typescript-icon" },
           { name: "HTML5", icon: "logos:html-5" },
           { name: "CSS3", icon: "logos:css-3" },
+          // { name: "Bootstrap", icon: "logos:bootstrap", color: "#7952B3" },
         ],
       },
       backend: {
